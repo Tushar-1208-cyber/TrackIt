@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Mark Pro", "Figtree", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-brand-red: #FF0000;
+  --color-brand-red-text: #C40000;
+  --color-brand-yellow: #FFBC00;
+  --color-brand-orange: #FF5500;
+  --color-brand-pink: #FF0086;
+  --color-brand-green: #00D647;
+  --color-brand-blue: #0098FF;
+  --color-brand-purple: #8A40FF;
+  --color-brand-royal: #003399;
+}
+
+:root {
+  /* Digii Brand Palette */
+  --digii-red: #FF0000;
+  --digii-red-text: #C40000;
+  --digii-red-cta: #D60000;
+  --digii-yellow: #FFBC00;
+  --digii-orange: #FF5500;
+  --digii-pink: #FF0086;
+  --digii-green: #00D647;
+  --digii-blue: #0098FF;
+  --digii-purple: #8A40FF;
+  --digii-royal: #003399;
+
+  /* Light Theme Surfaces & Text */
+  --bg-canvas: #F3F5F9;
+  --bg-app: #F8F9FC;
+  --bg-surface: #FFFFFF;
+  --bg-surface-subtle: #F1F3F8;
+  --bg-surface-hover: #EAEDF5;
+  --border-subtle: #E3E7F0;
+  --border-strong: #CBD2E1;
+
+  --text-primary: #101423;
+  --text-secondary: #4A5268;
+  --text-muted: #667085;
+  --text-heading: #003399;
+
+  /* WCAG AA-safe small text on light surfaces */
+  --text-blue: #0062A8;
+  --text-purple: #6822D9;
+  --text-orange: #B83B00;
+  --text-pink: #B80060;
+  --text-green: #006B24;
+  --text-yellow: #7A5600;
+  --text-royal: #003399;
+
+  color-scheme: light;
+}
+
+.dark {
+  --bg-canvas: #090B10;
+  --bg-app: #0F1219;
+  --bg-surface: #171B26;
+  --bg-surface-subtle: #1F2433;
+  --bg-surface-hover: #272E40;
+  --border-subtle: #2A3142;
+  --border-strong: #3B445B;
+
+  --text-primary: #F3F5FA;
+  --text-secondary: #B8C0D4;
+  --text-muted: #8B95AD;
+  --text-heading: #E8EEFF;
+
+  /* WCAG AA-safe small text on dark surfaces */
+  --text-blue: #5EC0FF;
+  --text-purple: #B98EFF;
+  --text-orange: #FF8E57;
+  --text-pink: #FF6EB8;
+  --text-green: #4ADE80;
+  --text-yellow: #FFD24D;
+  --text-royal: #8AB4FF;
+  --digii-red-text: #FF7070;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Visible focus rings for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid var(--digii-royal);
+  outline-offset: 2px;
+}
+
+.dark :focus-visible {
+  outline-color: #5EC0FF;
+}
+
+/* Custom subtle scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Respect prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
